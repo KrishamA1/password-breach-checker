@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Password Breach Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="card">
+    <h1>Password Breach Checker</h1>
+    <p class="intro">Find out how strong a password is and whether it has appeared in a data breach.
+      Your password is <strong>never sent anywhere</strong>: only the first 5 characters of a scrambled
+      version (its SHA-1 hash) go to the breach service.</p>
+
+    <form id="form" autocomplete="off">
+      <label for="password">Password</label>
+      <div class="row">
+        <input id="password" type="password" maxlength="256" autocomplete="off" spellcheck="false" required>
+        <button type="button" id="toggle" class="ghost" aria-label="Show password">Show</button>
+      </div>
+      <label class="check"><input type="checkbox" id="offline"> Offline only (skip the breach check)</label>
+      <button type="submit" id="submit">Check password</button>
+    </form>
+
+    <section id="result" hidden aria-live="polite">
+      <div class="meter" aria-hidden="true"><span id="bar"></span></div>
+      <p id="label" class="label"></p>
+      <p id="details" class="muted"></p>
+      <p id="breach" class="breach"></p>
+      <h2>Time to crack (estimate)</h2>
+      <ul id="times"></ul>
+      <h2 id="problems-title">Problems</h2>
+      <ul id="problems"></ul>
+      <h2>Tips</h2>
+      <ul id="tips"></ul>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
