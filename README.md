@@ -2,7 +2,7 @@
 
 **Check how strong a password is, and whether it has already been leaked in a data breach, without ever sending your password anywhere.**
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-web%20page-000000?logo=flask&logoColor=white) ![Tests](https://img.shields.io/badge/tests-25%20passing-2e7d32) ![Privacy](https://img.shields.io/badge/privacy-k--anonymity-0e5e54)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-web%20page-000000?logo=flask&logoColor=white) [![tests](https://github.com/KrishamA1/password-breach-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/KrishamA1/password-breach-checker/actions/workflows/tests.yml) ![Privacy](https://img.shields.io/badge/privacy-k--anonymity-0e5e54)
 
 | A weak password | A strong passphrase |
 |---|---|
